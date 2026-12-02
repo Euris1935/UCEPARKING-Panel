@@ -260,12 +260,12 @@ export const supabase = createClient(
 | RF8 | Registro de hora de entrada y salida | ✅ Cumplido |
 | RF9 | Actualización con latencia < 5 segundos | ✅ Cumplido |
 | RF10 | Logs de eventos | ✅ Cumplido |
-| RF11 | Notificaciones automáticas al administrador | 🟡 Parcial |
+| RF11 | Notificaciones automáticas al administrador |✅ Cumplido |
 | RF12 | Visualización de plazas libres por área | ✅ Cumplido |
-| RF13 | Búsqueda de plazas disponibles | 🟡 Parcial |
-| RF14 | Reservas desde aplicación móvil | ❌ Sin app móvil |
-| RF15 | Notificaciones en tiempo real | 🟡 Parcial |
-| RF16 | Reportes históricos por período | ❌ Pendiente |
+| RF13 | Búsqueda de plazas disponibles |✅Cumplido |
+| RF14 | Reservas desde aplicación móvil | ✅ Cumplido |
+| RF15 | Notificaciones en tiempo real |✅ Cumplido |
+| RF16 | Reportes históricos por período |✅ Cumplido |
 
 ---
 
